@@ -23,7 +23,10 @@ pnpm-debug.log*
 .trae/
 .vercel/
 .netlify/
+.history/
 .env
 .env.*
 *.local
 *.swp
+*_archive.md
+Test_Bench/exports/
