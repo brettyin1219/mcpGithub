@@ -1,0 +1,30 @@
+{
+  "name": "v5-test-bench",
+  "version": "1.6.0",
+  "description": "Build and test tools for the QiuZhen V5.0 platform.",
+  "private": true,
+  "scripts": {
+    "clean:workspace": "node clean_workspace.js",
+    "clean:queues": "node clean_queues.js",
+    "clean": "npm run clean:queues && npm run clean:workspace",
+    "build:all": "npm run clean && node build_all.js",
+    "render": "node renderer.js",
+    "render:all": "node render_all.js",
+    "factory:create-medical-labeler": "node factory_run.js --recipe=create_blueprint --customer=request_medical_labeler_v2.json",
+    "factory:create-blueprint": "node factory_run.js --recipe=create_blueprint --customer=request_new_blueprint_example.json",
+    "factory:create-project": "node factory_run.js --recipe=create_project_recipe --customer=request_medical_labeler_v2.json",
+    "factory:create-breast-uw-project": "node factory_run.js --recipe=create_project_recipe --customer=request_breast_underwriting_project.json",
+    "test:api:b2b-poster": "node api_v1_test_client.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "bullmq": "^5.7.10",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "puppeteer": "^22.9.0",
+    "rimraf": "^6.1.0",
+    "serve-static": "^1.15.0",
+    "uuid": "^9.0.1"
+  }
+}

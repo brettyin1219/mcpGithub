@@ -1,0 +1,62 @@
+[
+  {
+    "tenantId": "dehua_a2c_podcast_promo",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "citicpru_a2c_poster",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "taikang_a2c_senior_community_poster",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "dehua_b2a_medical_promo",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "insurance_b2a_retirement_promo",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "huatai_a2c_poster",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "haola_b2a_poster",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "haola_b2b_poster",
+    "recipeName": "b2b_sales_material_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "dehua_report_podcast_service",
+    "recipeName": "medical_report_to_podcast",
+    "enabled": true
+  },
+  {
+    "tenantId": "metlife_a2c_poster",
+    "recipeName": "b2c_poster_generation",
+    "enabled": true
+  },
+  {
+    "tenantId": "breast_nodule_underwriting",
+    "recipeName": "breast_nodule_underwriting",
+    "enabled": true
+  },
+  {
+    "tenantId": "medical_report_structuring",
+    "recipeName": "structure_medical_report",
+    "enabled": true
+  }
+]
